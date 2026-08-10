@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My NANO ❤️</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            position: relative;
+            padding: 20px;
+        }
+
+        /* خلفية قلوب متساقطة كثيرة */
+        .heart-bg {
+            position: absolute;
+            color: rgba(255, 255, 255, 0.6);
+            animation: float 6s linear infinite;
+            top: -10%;
+            pointer-events: none;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(105vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* كارت المصالحة */
+        .card {
+            background: rgba(255, 255, 255, 0.93);
+            padding: 35px 25px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(219, 112, 147, 0.35);
+            text-align: center;
+            max-width: 480px;
+            width: 100%;
+            z-index: 10;
+            backdrop-filter: blur(8px);
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            position: relative;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            direction: ltr;
+        }
+
+        p {
+            color: #444;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 30px;
+            direction: ltr;
+            text-align: center;
+            word-wrap: break-word;
+        }
+
+        /* حاوية الزرار القلب والقلوب اللي حواليه */
+        .heart-button-wrapper {
+            position: relative;
+            display: inline-block;
+            margin: 20px 0;
+        }
+
+        /* الزرار على شكل قلب أحمر */
+        .heart-btn {
+            width: 170px;
+            height: 150px;
+            background-color: #ff1744;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            position: relative;
+            transform: rotate(-45deg);
+            box-shadow: 0 10px 25px rgba(255, 23, 68, 0.5);
+            transition: transform 0.3s ease, background-color 0.3s;
+            animation: pulse 1.5s infinite;
+            margin: 30px auto;
+        }
+
+        .heart-btn::before,
+        .heart-btn::after {
+            content: "";
+            width: 170px;
+            height: 150px;
+            background-color: #ff1744;
+            border-radius: 50%;
+            position: absolute;
+        }
+
+        .heart-btn::before {
+            top: -85px;
+            left: 0;
+        }
+
+        .heart-btn::after {
+            left: 85px;
+            top: 0;
+        }
+
+        /* النص جوه الزرار القلب */
+        .btn-text {
+            position: relative;
+            z-index: 2;
+            transform: rotate(45deg);
+            direction: ltr;
+            text-align: center;
+            padding: 10px;
+            line-height: 1.3;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .heart-btn:hover {
+            background-color: #d50000;
+            transform: rotate(-45deg) scale(1.08);
+        }
+
+        .heart-btn:hover::before,
+        .heart-btn:hover::after {
+            background-color: #d50000;
+        }
+
+        @keyframes pulse {
+            0% { transform: rotate(-45deg) scale(1); }
+            50% { transform: rotate(-45deg) scale(1.06); }
+            100% { transform: rotate(-45deg) scale(1); }
+        }
+
+        /* قلوب صغيرة حوالين الزرار */
+        .decor-heart {
+            position: absolute;
+            color: #ff4081;
+            font-size: 18px;
+            animation: floatAround 2s infinite ease-in-out alternate;
+            pointer-events: none;
+        }
+
+        @keyframes floatAround {
+            0% { transform: translateY(0) scale(1); }
+            100% { transform: translateY(-8px) scale(1.2); }
+        }
+
+        /* الجزء المخفي لطلب الصورة */
+        .secret-message {
+            display: none;
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 2px dashed #ffe1e8;
+            color: #c2185b;
+            font-size: 1.15rem;
+            font-weight: 600;
+            direction: ltr;
+            animation: fadeIn 0.8s ease-in-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- القلوب المتساقطة في الخلفية -->
+    <div class="heart-bg" style="left: 5%; font-size: 20px; animation-duration: 6s;">❤️</div>
+    <div class="heart-bg" style="left: 15%; font-size: 28px; animation-duration: 8s;">💖</div>
+    <div class="heart-bg" style="left: 25%; font-size: 18px; animation-duration: 5s;">💕</div>
+    <div class="heart-bg" style="left: 35%; font-size: 24px; animation-duration: 7s;">❤️</div>
+    <div class="heart-bg" style="left: 45%; font-size: 22px; animation-duration: 9s;">💗</div>
+    <div class="heart-bg" style="left: 55%; font-size: 19px; animation-duration: 6s;">✨</div>
+    <div class="heart-bg" style="left: 65%; font-size: 30px; animation-duration: 8s;">❤️</div>
+    <div class="heart-bg" style="left: 75%; font-size: 22px; animation-duration: 5s;">💖</div>
+    <div class="heart-bg" style="left: 85%; font-size: 26px; animation-duration: 7s;">💕</div>
+    <div class="heart-bg" style="left: 95%; font-size: 20px; animation-duration: 9s;">❤️</div>
+
+    <!-- الكارت الرئيسي -->
+    <div class="card">
+        <h1>Juryyy (Nanoooooooooo) ❤️</h1>
+        
+        <p>
+            ana 2asseff walahyy 3ala el 7asall fe el acc byta3 shipp we dipp da we bgdd mesh 3ayezz tekonyy za3lnaa mnyy ana ba7bekk 2wyy walahyy entyy 27laa 7aga fe 7aytyy 2oksemm belahh ana ba3sh2ekk ya 7aytyy kolhaaaa ana 3omryy ma 7asbekk ana walahyy meshh 3ayez 7aga fe el donyaa kolhaa 8irekk ya 7aytyy enttyy ana bamott fekyy 2oksemm belahh ana ba3sh2 koll detaill fekyy sh3arekk bamott fyy 3NKYY 27laa 3yonn fe el donyaa kolaa we 2ktarr bntt 2moraa fe el donyaa kolhaa we 27laaa 8alsaaaa fe 7aytyy kolaaaa walahyy ba7bekkkk 2wyyyy ya nanooo walahyy ba7bekkkkkkkkkk 2wyyyyyyyyyyyyyyyyyyyyyyyyy
+        </p>
+
+        <!-- حاوية الزرار القلب والقلوب حوله -->
+        <div class="heart-button-wrapper">
+            <!-- القلوب المحيطة بالزرار -->
+            <span class="decor-heart" style="top: -30px; left: -20px; animation-delay: 0s;">❤️</span>
+            <span class="decor-heart" style="top: -40px; right: -20px; animation-delay: 0.3s;">💕</span>
+            <span class="decor-heart" style="bottom: -20px; left: -30px; animation-delay: 0.6s;">💖</span>
+            <span class="decor-heart" style="bottom: -20px; right: -30px; animation-delay: 0.9s;">💗</span>
+            <span class="decor-heart" style="top: 40%; left: -45px; animation-delay: 0.2s;">❤️</span>
+            <span class="decor-heart" style="top: 40%; right: -45px; animation-delay: 0.5s;">💓</span>
+            <span class="decor-heart" style="top: -50px; left: 40%; animation-delay: 0.7s;">✨</span>
+
+            <!-- الزرار القلب -->
+            <button class="heart-btn" onclick="revealRequest()">
+                <span class="btn-text">dousyy henaa ya 7aytyy kolhaa ❤️</span>
+            </button>
+        </div>
+
+        <!-- الطلب المعدل بعد الضغط -->
+        <div class="secret-message" id="requestBox">
+            yaa juryy 3ashnn 5atryy plsss momkenn el sraa byta3ett 3nkyy 27laa 3yonn fe el donyaa kolhaaa 27laa 3yonn hazell fe el donyaa kolhaaaa 🥺❤️
+        </div>
+    </div>
+
+    <script>
+        function revealRequest() {
+            var box = document.getElementById('requestBox');
+            box.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
